@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Degree two is already impossible by the restriction to a padded order-three block in Corollary 4. The threshold still includes all smaller formal degrees.",
+      "clause": "section-5-common-multiplier-degree-3",
+      "conclusion": "A witness forces degree three by the source lower bound. A negative answer excludes three, leaving four or five until the higher cutoff is decided.",
+      "definitions": "The real Gram substitution uses twenty-five independent frame entries. The source uses the five nontrivial non-sign Specht blocks. The Lean quadratic form uses their equivalent copies on the sign complement of the real regular representation. Each block projection is linear over the real coefficients.",
+      "dependencies": "The sign vector pairs to one with the identity coordinate. Subtracting this coordinate times the sign pairing gives a surjective projection onto the sign complement. Restricting to each block and summing the pullbacks through the fixed real block maps preserve polynomial sums of squares in both directions. The negative degree-two result is independent of this equivalence.",
+      "hypotheses": "One real multiplier of the specified total degree, measured before Gram substitution, is required. Strict positivity is tested on every positive-diagonal positive semidefinite matrix. The degree cutoff is three in the initial matrix variables.",
+      "nonvacuity": "The positive diagonal domain includes the identity and singular all-ones examples. The source degree-five multiplier establishes existence above this threshold.",
+      "quantifiers": "There exists one common multiplier of total degree at most three, with simultaneous polynomial identities for all five source gaps and no restriction on the frame rank.",
+      "scope_and_credit": "This is the second threshold needed to distinguish all three values of the exact least degree asked in Section 5, and retains the source attribution.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2dfbe8df3ad2a86fb03fccfa902c96826b217a9d9d1593b32325d1d978a9a737",
+  "repository": "lean4human/L4H-20261226-183311-9220-DegreeThreeCommonSumOfSquaresMultiplier",
+  "reviewer_operation": "site-review-a1gIlishvj-lntFSb7rcCr8vGIH1UGmDPxqFS8bJLYc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "There exists one common multiplier of total degree at most three, with simultaneous polynomial identities for all five source gaps and no restriction on the frame rank. One real multiplier of the specified total degree, measured before Gram substitution, is required. Strict positivity is tested on every positive-diagonal positive semidefinite matrix. The degree cutoff is three in the initial matrix variables. A witness forces degree three by the source lower bound. A negative answer excludes three, leaving four or five until the higher cutoff is decided. The sign vector pairs to one with the identity coordinate. Subtracting this coordinate times the sign pairing gives a surjective projection onto the sign complement. Restricting to each block and summing the pullbacks through the fixed real block maps preserve polynomial sums of squares in both directions. The negative degree-two result is independent of this equivalence. This is the second threshold needed to distinguish all three values of the exact least degree asked in Section 5, and retains the source attribution.",
+  "source_digest": "f3f7d942891a8040d634e8a3a855f9e544dcaa44d13290e81c6811ffaec9352f",
+  "target_id": "proposition"
+}
